@@ -77,6 +77,19 @@
 			<artifactId>spring-security-crypto</artifactId>
 		</dependency>
 
+		<!-- Apache POI para Excel -->
+		<dependency>
+			<groupId>org.apache.poi</groupId>
+			<artifactId>poi-ooxml</artifactId>
+			<version>5.2.4</version>
+		</dependency>
+
+		<!-- Apache PDFBox para PDF -->
+		<dependency>
+			<groupId>org.apache.pdfbox</groupId>
+			<artifactId>pdfbox</artifactId>
+			<version>2.0.29</version>
+		</dependency>
 
 	</dependencies>
 
